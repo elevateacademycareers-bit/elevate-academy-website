@@ -34,7 +34,7 @@ export function Hero() {
           </p>
           <ul aria-label="Team highlights" className="mt-7 max-w-xl divide-y divide-gold/30 border-y border-gold/30">
             {highlights.map(({ figure, detail }) => (
-              <li key={figure} className="grid grid-cols-[4.5rem_1fr] items-baseline gap-3 py-2.5 sm:grid-cols-[6rem_1fr] sm:gap-5">
+              <li key={figure} className="hero-highlight grid grid-cols-[4.5rem_1fr] items-baseline gap-3 py-2.5 sm:grid-cols-[6rem_1fr] sm:gap-5">
                 <strong className="gold-text hero-stat text-2xl font-semibold tabular-nums sm:text-4xl">{figure}</strong>{" "}
                 <span className="text-sm font-medium text-cream sm:text-lg">{detail}</span>
               </li>
