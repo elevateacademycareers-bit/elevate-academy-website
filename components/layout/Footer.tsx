@@ -26,7 +26,7 @@ export function Footer() {
           </ul>
         </div>
         <div className="lg:col-span-3">
-          <h2 className="eyebrow mb-4 font-sans">Financial Solutions</h2>
+          <h2 className="eyebrow mb-4 font-sans">Financial Services</h2>
           <ul className="space-y-2 text-sm">
             {services.map((s) => (
               <li key={s.slug}><Link className="text-mist hover:text-gold-light" href={`/solutions#${s.slug}`}>{s.title}</Link></li>

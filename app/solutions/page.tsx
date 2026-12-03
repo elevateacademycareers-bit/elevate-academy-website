@@ -7,7 +7,7 @@ import { Icon } from "@/components/ui/Icon";
 import { ButtonLink } from "@/components/ui/Button";
 
 export const metadata = pageMeta(
-  "Financial Solutions",
+  "Financial Services",
   "Investment services, insurance solutions and other financial services under one roof, offered by licensed representatives.",
   "/solutions"
 );
@@ -16,7 +16,7 @@ export default function SolutionsPage() {
   return (
     <>
       <PageHero
-        eyebrow="Financial Solutions"
+        eyebrow="Financial Services"
         title="Services Under One Roof."
         intro="Investments, insurance and other financial services — with personalized guidance and an annual review, not just products."
       />
