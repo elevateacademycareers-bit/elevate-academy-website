@@ -77,6 +77,17 @@ export const advisers: Adviser[] = [
     bio: [],
     photo: "/images/advisers/amal-gopi.jpeg",
   },
+  {
+    slug: "jthin-jose",
+    name: "Jthin Jose",
+    title: "Senior Financial Associate",
+    credentials: [],
+    licensedIn: [],
+    expertise: [],
+    shortBio: "Senior Financial Associate at Elevate Academy.",
+    bio: [],
+    photo: "/images/advisers/jthin-jose.jpeg",
+  },
   ...[1, 2, 3, 4, 5, 6].map(placeholderAdviser),
 ];
 
