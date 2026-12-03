@@ -22,10 +22,12 @@ export function Hero() {
 
       <div className="container-x">
         <div className="max-w-3xl">
-          <p className="eyebrow mb-6 animate-rise text-lg sm:text-2xl">{site.name}</p>
-          <h1 id="hero-title" className="text-[2.6rem] leading-[1.08] sm:text-6xl lg:text-7xl animate-lift">
-            Build a Stronger Financial Future. <span className="gold-text italic">Together.</span>
+          <h1 id="hero-title" className="text-[2.6rem] leading-[1.08] text-gold sm:text-6xl lg:text-7xl animate-lift">
+            {site.name}
           </h1>
+          <p className="mt-6 animate-rise text-lg sm:text-2xl">
+            Build a Stronger Financial Future. <span className="gold-text italic">Together.</span>
+          </p>
           <p className="mt-6 max-w-xl text-lg text-mist md:text-xl animate-rise [animation-delay:240ms]">
             Guidance for today. Foundations for tomorrow.
           </p>
