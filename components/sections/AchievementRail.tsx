@@ -5,7 +5,7 @@ import { Pause, Play } from "lucide-react";
 
 const scrollSpeed = 36;
 
-export function AchievementRail({ children }: { children: ReactNode }) {
+export function AchievementRail({ children, label = "Achievement photos" }: { children: ReactNode; label?: string }) {
   const viewportRef = useRef<HTMLDivElement>(null);
   const trackRef = useRef<HTMLDivElement>(null);
   const [paused, setPaused] = useState(false);
@@ -62,7 +62,7 @@ export function AchievementRail({ children }: { children: ReactNode }) {
       <div
         ref={viewportRef}
         role="region"
-        aria-label="Achievement photos"
+        aria-label={label}
         tabIndex={canScroll ? 0 : undefined}
         className="overflow-x-auto"
         onFocus={() => setInteracting(true)}
