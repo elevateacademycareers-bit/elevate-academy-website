@@ -6,13 +6,13 @@ import type { Adviser } from "@/content/people";
 export function AdviserCard({ adviser }: { adviser: Adviser }) {
   return (
     <article className="card group flex h-full flex-col overflow-hidden transition duration-500 hover:border-gold/50">
-      <div className="relative aspect-[4/5] overflow-hidden">
+      <div className="relative aspect-square overflow-hidden md:aspect-[4/5]">
         <SiteImage
           src={adviser.photo || "/images/advisers/office-stock.webp"}
           alt={adviser.photo ? `Portrait of ${adviser.name}` : ""}
           fill
           sizes="(min-width:1024px) 33vw, (min-width:768px) 50vw, 90vw"
-          className="object-cover transition duration-700 group-hover:scale-[1.03]"
+          className="origin-top object-cover object-top transition duration-700 group-hover:scale-[1.03]"
         />
         {adviser.placeholder && <span className="placeholder-tag absolute left-4 top-4">Placeholder</span>}
       </div>
@@ -28,7 +28,7 @@ export function AdviserCard({ adviser }: { adviser: Adviser }) {
         </ul>
         <Link
           href={`/advisers/${adviser.slug}`}
-          className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold-light hover:text-gold"
+          className="mt-2 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-gold-light hover:text-gold"
         >
           View profile<span className="sr-only"> of {adviser.name}</span> <ArrowRight className="h-4 w-4" aria-hidden />
         </Link>

@@ -37,8 +37,8 @@ export default async function AdviserPage({ params }: { params: Promise<{ slug: 
         <Link href="/advisers" className="inline-flex items-center gap-2 text-sm text-mist hover:text-gold-light"><ArrowLeft className="h-4 w-4" aria-hidden /> All advisers</Link>
         <div className="mt-8 grid gap-12 lg:grid-cols-5">
           <div className="lg:col-span-2">
-            <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-line">
-              <SiteImage src={a.photo || "/images/advisers/office-stock.webp"} alt={a.photo ? `Portrait of ${a.name}` : ""} fill priority sizes="(min-width:1024px) 40vw, 100vw" className="object-cover" />
+            <div className="relative aspect-square overflow-hidden rounded-2xl border border-line md:aspect-[4/5]">
+              <SiteImage src={a.photo || "/images/advisers/office-stock.webp"} alt={a.photo ? `Portrait of ${a.name}` : ""} fill priority sizes="(min-width:1024px) 40vw, 100vw" className="object-cover object-top" />
             </div>
           </div>
           <div className="lg:col-span-3">
