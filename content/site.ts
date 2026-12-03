@@ -29,10 +29,10 @@ export const site = {
   },
 
   contact: {
-    email: "PLACEHOLDER — contact@yourdomain.ca",
-    phone: "PLACEHOLDER — (000) 000-0000",
-    phoneHref: "", // e.g. "tel:+10000000000"
-    emailHref: "", // e.g. "mailto:contact@yourdomain.ca"
+    email: "elevate.academy.careers@gmail.com",
+    phone: "+1 613-608-6267",
+    phoneHref: "tel:+16136086267",
+    emailHref: "mailto:elevate.academy.careers@gmail.com",
     address: "", // Leave empty if no public office address is approved
     hours: "PLACEHOLDER — Office hours",
   },
