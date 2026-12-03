@@ -19,8 +19,8 @@ export const site = {
     text: "Families across Canada who feel confident about their finances — protected today and building wealth they can pass on.",
     draft: true,
   },
-  /** Configure via NEXT_PUBLIC_CALENDLY_URL. Never hard-code an invented link. */
-  calendlyUrl: process.env.NEXT_PUBLIC_CALENDLY_URL || "",
+  /** Override the public booking link with NEXT_PUBLIC_CALENDLY_URL if needed. */
+  calendlyUrl: process.env.NEXT_PUBLIC_CALENDLY_URL || "https://calendly.com/elevate-academy-careers/30min",
 
   /** Affiliation as shown in the Team Elevate presentation. */
   affiliation: {

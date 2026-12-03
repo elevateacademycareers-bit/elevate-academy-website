@@ -40,6 +40,11 @@ export function AppointmentSection({ headingLevel = "h2" }: { headingLevel?: "h1
         </div>
         <div className="lg:col-span-3">
           <CalendlyEmbed url={site.calendlyUrl} />
+          {site.calendlyUrl && (
+            <a href={site.calendlyUrl} target="_blank" rel="noopener noreferrer" className="mt-4 inline-block text-sm text-gold-light underline">
+              Open booking in Calendly
+            </a>
+          )}
         </div>
       </div>
     </section>
