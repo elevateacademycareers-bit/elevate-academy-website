@@ -5,7 +5,7 @@ import { advisers } from "@/content/people";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const routes = ["", "/about", "/solutions", "/business-opportunity", "/advisers", "/gallery", "/testimonials", "/contact", "/book-appointment", "/privacy-policy", "/terms"];
+  const routes = ["", "/about", "/mission-and-vision", "/solutions", "/business-opportunity", "/advisers", "/gallery", "/testimonials", "/contact", "/book-appointment", "/privacy-policy", "/terms"];
   const now = new Date();
   return [
     ...routes.map((r) => ({ url: `${site.url}${r}/`, lastModified: now, changeFrequency: "monthly" as const, priority: r === "" ? 1 : 0.7 })),

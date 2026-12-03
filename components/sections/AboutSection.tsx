@@ -9,8 +9,7 @@ export const pillars: { icon: typeof Target; title: string; text: string; draft?
   {
     icon: Eye,
     title: "Our Vision",
-    text: "Families across Canada who feel confident about their finances — protected today and building wealth they can pass on.",
-    draft: true,
+    ...site.vision,
   },
   {
     icon: HeartHandshake,

@@ -15,6 +15,10 @@ export const site = {
     `${name} builds financial foundations for Canadian families and develops licensed financial professionals through the Experior Financial Group agency model.`,
   mission:
     "Building financial foundations for families to empower them today and leave a legacy for tomorrow.",
+  vision: {
+    text: "Families across Canada who feel confident about their finances — protected today and building wealth they can pass on.",
+    draft: true,
+  },
   /** Configure via NEXT_PUBLIC_CALENDLY_URL. Never hard-code an invented link. */
   calendlyUrl: process.env.NEXT_PUBLIC_CALENDLY_URL || "",
 
@@ -49,6 +53,7 @@ export const site = {
 export const nav = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
+  { label: "Mission and Vision", href: "/mission-and-vision" },
   { label: "Services", href: "/solutions" },
   { label: "Business Opportunity", href: "/business-opportunity" },
   { label: "Our Team", href: "/advisers" },
