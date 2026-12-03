@@ -29,7 +29,7 @@ export default async function AdviserPage({ params }: { params: Promise<{ slug: 
     ["Credentials & licences", a.credentials.join(", ")],
     ["Licensed in", a.licensedIn.join(", ")],
     ["Areas of expertise", a.expertise.join(", ")],
-  ];
+  ].filter(([, value]) => value);
 
   return (
     <section className="pt-32 pb-20 md:pt-40">
@@ -46,7 +46,7 @@ export default async function AdviserPage({ params }: { params: Promise<{ slug: 
             <h1 className="text-4xl md:text-6xl">{a.name}</h1>
             <p className="mt-3 text-lg text-gold">{a.title}</p>
             <div className="gold-rule mt-6 w-24" aria-hidden />
-            <div className="mt-8 space-y-4 text-mist">{a.bio.map((p, i) => <p key={i}>{p}</p>)}</div>
+            {a.bio.length > 0 && <div className="mt-8 space-y-4 text-mist">{a.bio.map((p, i) => <p key={i}>{p}</p>)}</div>}
             <dl className="mt-10 grid gap-px overflow-hidden rounded-xl border border-line bg-line sm:grid-cols-2">
               {facts.map(([k, v]) => (
                 <div key={k} className="bg-card p-5">

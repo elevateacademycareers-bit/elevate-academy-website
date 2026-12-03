@@ -43,7 +43,20 @@ const placeholderAdviser = (n: number): Adviser => ({
   placeholder: true,
 });
 
-export const advisers: Adviser[] = [1, 2, 3, 4, 5, 6].map(placeholderAdviser);
+export const advisers: Adviser[] = [
+  {
+    slug: "vinu-sunny",
+    name: "Vinu Sunny",
+    title: "Executive Director",
+    credentials: [],
+    licensedIn: [],
+    expertise: [],
+    shortBio: "Executive Director at Elevate Academy.",
+    bio: [],
+    photo: "/images/advisers/vinu-sunny.jpeg",
+  },
+  ...[1, 2, 3, 4, 5, 6].map(placeholderAdviser),
+];
 
 export type Testimonial = {
   name: string;
