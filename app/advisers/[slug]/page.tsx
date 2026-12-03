@@ -38,7 +38,7 @@ export default async function AdviserPage({ params }: { params: Promise<{ slug: 
         <div className="mt-8 grid gap-12 lg:grid-cols-5">
           <div className="lg:col-span-2">
             <div className="relative aspect-square overflow-hidden rounded-2xl border border-line md:aspect-[4/5]">
-              <SiteImage src={a.photo || "/images/advisers/office-stock.webp"} alt={a.photo ? `Portrait of ${a.name}` : ""} fill priority sizes="(min-width:1024px) 40vw, 100vw" className="object-cover object-top" />
+              <SiteImage src={a.photo || "/images/advisers/office-stock.webp"} alt={a.photo ? `Portrait of ${a.name}` : ""} fill priority sizes="(min-width:1024px) 40vw, 100vw" className="object-cover object-top" style={{ objectPosition: a.photoPosition }} />
             </div>
           </div>
           <div className="lg:col-span-3">

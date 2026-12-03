@@ -21,6 +21,7 @@ export type Adviser = {
   shortBio: string;
   bio: string[];
   photo?: string; // e.g. "/images/advisers/jane-doe.webp"
+  photoPosition?: string;
   email?: string;
   phone?: string;
   linkedin?: string;
@@ -87,6 +88,18 @@ export const advisers: Adviser[] = [
     shortBio: "Senior Financial Associate at Elevate Academy.",
     bio: [],
     photo: "/images/advisers/jthin-jose.jpeg",
+  },
+  {
+    slug: "albin-joy",
+    name: "Albin Joy",
+    title: "Financial Associate",
+    credentials: [],
+    licensedIn: [],
+    expertise: [],
+    shortBio: "Financial Associate at Elevate Academy.",
+    bio: [],
+    photo: "/images/advisers/albin-joy.jpeg",
+    photoPosition: "center 26%",
   },
   ...[1, 2, 3, 4, 5, 6].map(placeholderAdviser),
 ];

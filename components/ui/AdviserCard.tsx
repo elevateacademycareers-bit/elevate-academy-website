@@ -12,6 +12,7 @@ export function AdviserCard({ adviser }: { adviser: Adviser }) {
           alt={adviser.photo ? `Portrait of ${adviser.name}` : ""}
           fill
           sizes="(min-width:1024px) 33vw, (min-width:768px) 50vw, 90vw"
+          style={{ objectPosition: adviser.photoPosition }}
           className="origin-top object-cover object-top transition duration-700 group-hover:scale-[1.03]"
         />
         {adviser.placeholder && <span className="placeholder-tag absolute left-4 top-4">Placeholder</span>}
