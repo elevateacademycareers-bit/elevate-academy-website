@@ -5,7 +5,7 @@ import { site } from "@/content/site";
 
 export function Hero() {
   return (
-    <section className="relative isolate flex min-h-[100svh] items-center overflow-hidden pt-28 pb-20" aria-labelledby="hero-title">
+    <section className="relative isolate flex min-h-[80svh] items-center overflow-hidden pt-28 pb-20" aria-labelledby="hero-title">
       {/* Replace /images/site/hero.webp with approved photography (skyline / team). Only this image is preloaded. */}
       <SiteImage
         src="/images/site/hero.webp"
@@ -28,10 +28,7 @@ export function Hero() {
           <p className="mt-6 animate-rise text-lg sm:text-2xl">
             Build a Stronger Financial Future. <span className="gold-text italic">Together.</span>
           </p>
-          <p className="mt-6 max-w-xl text-lg text-mist md:text-xl animate-rise [animation-delay:240ms]">
-            Guidance for today. Foundations for tomorrow.
-          </p>
-          <div className="mt-10 flex flex-col gap-4 sm:flex-row animate-rise [animation-delay:360ms]">
+          <div className="mt-10 flex flex-col gap-4 sm:flex-row animate-rise [animation-delay:240ms]">
             <ButtonLink href="/about" variant="outline" className="w-full sm:w-auto px-7 py-4">
               Explore Our Approach <ArrowRight className="h-4 w-4" aria-hidden />
             </ButtonLink>
