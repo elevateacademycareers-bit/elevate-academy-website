@@ -40,7 +40,7 @@ export const site = {
   /** Add only official, active profiles. Empty strings are hidden. */
   social: {
     facebook: "",
-    instagram: "",
+    instagram: "https://www.instagram.com/elevate.academy.careers/",
     linkedin: "",
     youtube: "",
   },
