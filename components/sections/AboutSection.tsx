@@ -1,28 +1,8 @@
 import { SiteImage } from "@/components/ui/SiteImage";
-import { ArrowRight, Compass, Eye, HeartHandshake, Target } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { site } from "@/content/site";
+import { pillars } from "@/content/pillars";
 import { ButtonLink } from "@/components/ui/Button";
-
-// Mission and Philosophy come from the presentation. Vision and Values are DRAFT wording — confirm with leadership.
-export const pillars: { icon: typeof Target; title: string; text: string; draft?: boolean }[] = [
-  { icon: Target, title: "Our Mission", text: site.mission },
-  {
-    icon: Eye,
-    title: "Our Vision",
-    ...site.vision,
-  },
-  {
-    icon: HeartHandshake,
-    title: "Our Values",
-    text: "Integrity, education, long-term relationships and putting each family's needs ahead of any single product.",
-    draft: true,
-  },
-  {
-    icon: Compass,
-    title: "Our Philosophy",
-    text: "Personalized guidance — not just products — with annual reviews and support through every stage of life.",
-  },
-];
 
 export function AboutSection({ full = false }: { full?: boolean }) {
   return (
@@ -39,9 +19,11 @@ export function AboutSection({ full = false }: { full?: boolean }) {
           <p className="eyebrow mb-4">About {site.name}</p>
           <h2 id="about-title" className="text-3xl md:text-5xl">More Than Financial Services. A Vision for Generations.</h2>
           <div className="gold-rule mt-6 w-24" aria-hidden />
-          <blockquote className="mt-8 border-l-2 border-gold pl-5 text-xl italic text-gold-light md:text-2xl">
-            “{site.mission}”
-          </blockquote>
+          {!full && (
+            <blockquote className="mt-8 border-l-2 border-gold pl-5 text-xl italic text-gold-light md:text-2xl">
+              “{site.mission}”
+            </blockquote>
+          )}
           <p className="mt-6 text-mist">
             Many families face rising expenses, debt, insufficient savings and the worry of what happens if illness or job loss strikes.
             {site.name} exists to help. Working with {site.affiliation.name}, our licensed agents bring banking, insurance and investment
@@ -54,18 +36,20 @@ export function AboutSection({ full = false }: { full?: boolean }) {
           )}
         </div>
       </div>
-      <div className="container-x mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-        {pillars.map(({ icon: I, title, text, draft }) => (
-          <div key={title} className="card p-6 transition hover:border-gold/50">
-            <div className="flex items-center justify-between">
-              <I className="h-6 w-6 text-gold" aria-hidden />
-              {draft && <span className="placeholder-tag">Draft</span>}
+      {!full && (
+        <div className="container-x mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {pillars.map(({ icon: I, title, text, draft }) => (
+            <div key={title} className="card p-6 transition hover:border-gold/50">
+              <div className="flex items-center justify-between">
+                <I className="h-6 w-6 text-gold" aria-hidden />
+                {draft && <span className="placeholder-tag">Draft</span>}
+              </div>
+              <h3 className="mt-4 text-xl">{title}</h3>
+              <p className="mt-2 text-sm text-mist">{text}</p>
             </div>
-            <h3 className="mt-4 text-xl">{title}</h3>
-            <p className="mt-2 text-sm text-mist">{text}</p>
-          </div>
-        ))}
-      </div>
+          ))}
+        </div>
+      )}
     </section>
   );
 }

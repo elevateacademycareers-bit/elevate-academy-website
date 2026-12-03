@@ -10,14 +10,14 @@ import { ButtonLink } from "@/components/ui/Button";
 
 export const metadata = pageMeta(
   "About Us",
-  `${site.name}'s mission is building financial foundations for families to empower them today and leave a legacy for tomorrow.`,
+  `Learn how ${site.name} helps Canadian families with insurance, investment and banking needs.`,
   "/about"
 );
 
 export default function AboutPage() {
   return (
     <>
-      <PageHero eyebrow="About Us" title="A Vision for Generations." intro={site.mission} />
+      <PageHero title="About Us" />
       <AboutSection full />
 
       <section className="section bg-ink-2/60" aria-labelledby="help-title">
