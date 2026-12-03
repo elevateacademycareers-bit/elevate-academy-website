@@ -78,6 +78,11 @@
     height: 1px;
     background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
   }
+  .hero-stat {
+    background-image: linear-gradient(100deg, #c9a45c 25%, #fff4d8 50%, #c9a45c 75%);
+    background-size: 250% 100%;
+    animation: hero-stat-shimmer 2.4s ease-out both;
+  }
   .card {
     background: var(--color-card);
     border: 1px solid var(--color-line);
@@ -100,6 +105,11 @@
     color: #101411; background: var(--color-gold-light);
     padding: .2rem .55rem; border-radius: 999px;
   }
+}
+
+@keyframes hero-stat-shimmer {
+  from { background-position: 100% 50%; }
+  to { background-position: 0% 50%; }
 }
 
 @media (prefers-reduced-motion: reduce) {
