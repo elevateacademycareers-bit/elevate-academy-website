@@ -2,9 +2,9 @@ import { SiteImage } from "@/components/ui/SiteImage";
 import { site } from "@/content/site";
 
 const highlights = [
+  { figure: "18", detail: "advisors helping families work toward their financial goals" },
   { figure: "3,000", detail: "families helped to protect their financial future through insurance" },
   { figure: "$1M", detail: "in investments facilitated by our team" },
-  { figure: "18", detail: "advisors helping families work toward their financial goals" },
 ];
 
 export function Hero() {
