@@ -12,7 +12,7 @@ export function AchievementSlider() {
         <div className="mb-6 flex items-end justify-between px-2 md:px-3">
           <div>
             <p className="eyebrow">Milestones</p>
-            <h2 id="achievements-title" className="mt-2 text-2xl md:text-3xl">Achievements & Recognition</h2>
+            <h2 id="achievements-title" className="mt-2 text-2xl md:text-3xl">Recognitions and Awards</h2>
           </div>
         </div>
         <AchievementRail>
