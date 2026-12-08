@@ -1,46 +1,26 @@
 {
-  "00-amal-gopi-excellence-club.jpeg": {
-    "alt": "Elevate Academy Excellence Club poster recognizing Amal Gopi of Windsor, Ontario, as a first-year achiever who earned $36,500 in his first year.",
-    "caption": "Amal Gopi · Excellence Club First-Year Achiever"
-  },
-  "00-iwin-promotion.png": {
-    "alt": "Elevate Academy congratulates IWIN on his promotion to Senior Financial Associate.",
-    "caption": "IWIN · Promoted to Senior Financial Associate"
-  },
-  "00-promotion-aarathy-vijayan.png": {
-    "alt": "Elevate Academy congratulates Aarathy Vijayan on her promotion to Senior Manager.",
-    "caption": "Aarathy Vijayan · Promoted to Senior Manager"
-  },
-  "00-promotion-amal-gopi.png": {
-    "alt": "Elevate Academy congratulates Amal Gopi on his promotion to Senior Financial Associate.",
-    "caption": "Amal Gopi · Promoted to Senior Financial Associate"
-  },
-  "00-promotion-jithin-jose.png": {
-    "alt": "Elevate Academy congratulates Jithin Jose on his promotion to Senior Financial Associate.",
-    "caption": "Jithin Jose · Promoted to Senior Financial Associate"
-  },
-  "00-promotion-vinu-sunny.png": {
-    "alt": "Elevate Academy congratulates Vinu Sunny on his promotion to Executive Director.",
-    "caption": "Vinu Sunny · Promoted to Executive Director"
-  },
-  "01-collaboration.webp": {
-    "alt": "People meeting in an office",
-    "caption": "Team collaboration (stock photo)"
-  },
-  "02-applause.webp": {
-    "alt": "Audience applauding in a conference room",
-    "caption": "Conference applause (stock photo)"
-  },
-  "03-planning.webp": {
-    "alt": "Notebooks and a pen on a table",
-    "caption": "Planning materials (stock photo)"
-  },
-  "04-conference.webp": {
-    "alt": "Attendee listening at a conference",
-    "caption": "Conference attendee (stock photo)"
-  },
-  "05-training-materials.webp": {
-    "alt": "Notebooks and tablets on a wooden table",
-    "caption": "Training materials (stock photo)"
-  }
+    "00-amal-gopi-excellence-club-green-gold.png":  {
+                                                        "alt":  "Elevate Academy Excellence Club poster recognizing Amal Gopi of Windsor, Ontario, as a first-year achiever who earned $36,500 in his first year.",
+                                                        "caption":  "Amal Gopi · Excellence Club First-Year Achiever"
+                                                    },
+    "00-iwin-promotion-green-gold.png":  {
+                                             "alt":  "Elevate Academy congratulates IWIN on his promotion to Senior Financial Associate.",
+                                             "caption":  "IWIN · Promoted to Senior Financial Associate"
+                                         },
+    "00-promotion-aarathy-vijayan-green-gold.png":  {
+                                                        "alt":  "Elevate Academy congratulates Aarathy Vijayan on her promotion to Senior Manager.",
+                                                        "caption":  "Aarathy Vijayan · Promoted to Senior Manager"
+                                                    },
+    "00-promotion-amal-gopi-green-gold.png":  {
+                                                  "alt":  "Elevate Academy congratulates Amal Gopi on his promotion to Senior Financial Associate.",
+                                                  "caption":  "Amal Gopi · Promoted to Senior Financial Associate"
+                                              },
+    "00-promotion-jithin-jose-green-gold.png":  {
+                                                    "alt":  "Elevate Academy congratulates Jithin Jose on his promotion to Senior Financial Associate.",
+                                                    "caption":  "Jithin Jose · Promoted to Senior Financial Associate"
+                                                },
+    "00-promotion-vinu-sunny-green-gold.png":  {
+                                                   "alt":  "Elevate Academy congratulates Vinu Sunny on his promotion to Executive Director.",
+                                                   "caption":  "Vinu Sunny · Promoted to Executive Director"
+                                               }
 }
