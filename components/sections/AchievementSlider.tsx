@@ -15,7 +15,7 @@ export function AchievementSlider() {
             <h2 id="achievements-title" className="mt-2 text-2xl md:text-3xl">Recognitions and Awards</h2>
           </div>
         </div>
-        <AchievementRail>
+        <AchievementRail compact>
           {posters.map((p, i) => (
             <figure key={p.src} className="card overflow-hidden">
               <div
@@ -27,12 +27,12 @@ export function AchievementSlider() {
                   alt={p.alt}
                   fill
                   draggable={false}
-                  sizes="(min-width:1024px) 50vw, 100vw"
+                  sizes="(min-width: 1024px) 32.2vw, (min-width: 768px) 40.6vw, 61.6vw"
                   loading={i < 2 ? "eager" : "lazy"}
                   className={p.height > p.width ? "object-contain" : "object-cover"}
                 />
               </div>
-              {p.caption && <figcaption className="px-5 py-4 text-sm text-gold-light">{p.caption}</figcaption>}
+              {p.caption && <figcaption className="px-3 py-2.5 text-sm text-gold-light md:px-4 md:py-3">{p.caption}</figcaption>}
             </figure>
           ))}
         </AchievementRail>

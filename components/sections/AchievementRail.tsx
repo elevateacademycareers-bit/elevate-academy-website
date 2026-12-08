@@ -4,7 +4,15 @@ import { Children, useEffect, useRef, useState, type ReactNode } from "react";
 
 const scrollSpeed = 36;
 
-export function AchievementRail({ children, label = "Achievement photos" }: { children: ReactNode; label?: string }) {
+export function AchievementRail({
+  children,
+  label = "Achievement photos",
+  compact = false,
+}: {
+  children: ReactNode;
+  label?: string;
+  compact?: boolean;
+}) {
   const viewportRef = useRef<HTMLDivElement>(null);
   const trackRef = useRef<HTMLDivElement>(null);
   const [touchPaused, setTouchPaused] = useState(false);
@@ -13,6 +21,9 @@ export function AchievementRail({ children, label = "Achievement photos" }: { ch
   const [focused, setFocused] = useState(false);
   const [reducedMotion, setReducedMotion] = useState(false);
   const slides = Children.toArray(children);
+  const slideClassName = compact
+    ? "w-[61.6%] shrink-0 px-2 md:w-[40.6%] md:px-3 lg:w-[32.2%]"
+    : "w-[88%] shrink-0 px-2 md:w-[58%] md:px-3 lg:w-[46%]";
   const canScroll = slides.length > 1;
   const paused = touchPaused || touching || hovered || focused;
 
@@ -80,12 +91,12 @@ export function AchievementRail({ children, label = "Achievement photos" }: { ch
     >
       <div ref={trackRef} className="flex">
         {slides.map((slide, index) => (
-          <div key={index} className="w-[88%] shrink-0 px-2 md:w-[58%] md:px-3 lg:w-[46%]">
+          <div key={index} className={slideClassName}>
             {slide}
           </div>
         ))}
         {canScroll && !reducedMotion && slides.map((slide, index) => (
-          <div key={index} aria-hidden="true" inert className="w-[88%] shrink-0 px-2 md:w-[58%] md:px-3 lg:w-[46%]">
+          <div key={index} aria-hidden="true" inert className={slideClassName}>
             {slide}
           </div>
         ))}
