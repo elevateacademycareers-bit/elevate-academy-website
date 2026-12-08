@@ -26,7 +26,7 @@ export function AchievementSlider() {
                   draggable={false}
                   sizes="(min-width:1024px) 50vw, 100vw"
                   loading={i < 2 ? "eager" : "lazy"}
-                  className="object-cover"
+                  className={p.height > p.width ? "object-contain" : "object-cover"}
                 />
               </div>
               {p.caption && <figcaption className="px-5 py-4 text-sm text-gold-light">{p.caption}</figcaption>}
