@@ -20,7 +20,7 @@ export function AchievementSlider() {
             <figure key={p.src} className="card overflow-hidden">
               <div
                 className="relative"
-                style={{ aspectRatio: p.height > p.width ? `${p.width} / ${p.height}` : "16 / 10" }}
+                style={{ aspectRatio: "1216 / 1293" }}
               >
                 <SiteImage
                   src={p.src}
