@@ -1,7 +1,7 @@
 import { Compass, Eye, HeartHandshake, Target } from "lucide-react";
 import { site } from "./site";
 
-// Mission and Philosophy come from the presentation. Vision and Values are DRAFT wording — confirm with leadership.
+// Mission and Philosophy come from the presentation. Values are draft wording.
 export const pillars: { icon: typeof Target; title: string; text: string; draft?: boolean }[] = [
   { icon: Target, title: "Our Mission", text: site.mission },
   {

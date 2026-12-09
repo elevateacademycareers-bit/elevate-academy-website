@@ -16,8 +16,7 @@ export const site = {
   mission:
     "Building financial foundations for families to empower them today and leave a legacy for tomorrow.",
   vision: {
-    text: "Families across Canada who feel confident about their finances — protected today and building wealth they can pass on.",
-    draft: true,
+    text: "Over the next 10 years, we aim to grow Elevate Academy into a team of 1,000 licensed financial professionals through training, mentorship, and hands-on field experience.",
   },
   /** Override the public booking link with NEXT_PUBLIC_CALENDLY_URL if needed. */
   calendlyUrl: process.env.NEXT_PUBLIC_CALENDLY_URL || "https://calendly.com/elevate-academy-careers/30min",
