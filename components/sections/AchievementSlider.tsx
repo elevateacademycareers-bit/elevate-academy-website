@@ -7,7 +7,7 @@ export function AchievementSlider() {
   const posters = getMedia("posters");
   if (!posters.length) return null;
   return (
-    <section className="relative -mt-10 pb-8 md:-mt-16" aria-labelledby="achievements-title">
+    <section className="relative pb-8" aria-labelledby="achievements-title">
       <div className="container-x">
         <div className="mb-6 flex items-end justify-between px-2 md:px-3">
           <div>
