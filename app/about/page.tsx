@@ -1,7 +1,7 @@
-import { Camera } from "lucide-react";
 import { pageMeta } from "@/lib/seo";
 import { site } from "@/content/site";
 import { PageHero } from "@/components/ui/PageHero";
+import { SiteImage } from "@/components/ui/SiteImage";
 
 export const metadata = pageMeta(
   "About Us",
@@ -31,11 +31,14 @@ export default function AboutPage() {
               </p>
             </div>
           </div>
-          <div className="grid aspect-[4/3] place-items-center rounded-2xl border border-dashed border-gold/40 bg-ink-2">
-            <div className="flex flex-col items-center gap-3 text-sm text-mist">
-              <Camera className="h-8 w-8 text-gold" aria-hidden />
-              Elevate Academy photo coming soon
-            </div>
+          <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-line">
+            <SiteImage
+              src="/images/site/team-workshop.webp"
+              alt="Illustration of five colleagues gathered around a table during a training workshop"
+              fill
+              sizes="(min-width: 768px) 50vw, 100vw"
+              className="object-cover"
+            />
           </div>
         </div>
       </section>
